@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/> 
+<meta content="width=device-width,initial-scale=1" name="viewport"/> 
+<meta content="Fateh’s Auto — student car dealership project" name="description"/> 
+<title>Sign in — Fateh’s Auto</title> 
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/> 
+<link href="assets/style.css" rel="stylesheet"/> 
+ 
+
+<style>
+  /* حاوية عبارة الترحيب */
+  .welcome { text-align: center; padding: 2.5rem 1rem 0.5rem; }
+
+  /* السطر الكبير: ينزل من الأعلى مع ظهور تدريجي */
+  .welcome__title {
+    font-size: clamp(1.6rem, 4vw, 2.6rem);
+    font-weight: 800;
+    margin: 0 0 0.6rem;
+    opacity: 0;
+    animation: welcome-down 0.9s ease-out forwards;
+  }
+
+  /* السطر الثاني: يصعد من الأسفل بعد نصف ثانية */
+  .welcome__text {
+    font-size: 1.1rem;
+    margin: 0;
+    opacity: 0;
+    animation: welcome-up 0.9s ease-out 0.5s forwards;
+  }
+
+  /* خط صغير يتمدد من المنتصف */
+  .welcome__line {
+    display: block;
+    height: 3px;
+    width: 0;
+    margin: 1.2rem auto 0;
+    background: currentColor;
+    border-radius: 2px;
+    animation: welcome-line 1s ease-out 1s forwards;
+  }
+
+  @keyframes welcome-down { from { opacity: 0; transform: translateY(-24px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes welcome-up   { from { opacity: 0; transform: translateY(24px); }  to { opacity: 1; transform: translateY(0); } }
+  @keyframes welcome-line { from { width: 0; } to { width: 90px; } }
+
+  /* سطر "ليس لدي حساب": النص وبجانبه الزر في صف واحد، وينزلان تحت بعض في الشاشات الضيقة (flex-wrap) */
+  .no-account {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(128, 128, 128, 0.35); /* خط رمادي فاصل فوق السطر */
+  }
+  .no-account p { margin: 0; font-weight: 600; }
+
+  /* لمن يفضلون تقليل الحركة: نلغي الأنيميشن */
+  @media (prefers-reduced-motion: reduce) {
+    .welcome__title, .welcome__text { animation: none; opacity: 1; }
+    .welcome__line { animation: none; width: 90px; }
+  }
+</style>
+    <link rel="stylesheet" href="assets/lab3.css">
+    <script defer src="assets/lab3.js?v=2"></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a> 
+
+<div class="topline">
+<div class="wrap topline__inner"><span>AUTOMOTIVE HOUSE</span><span>CONCEPT · STUDENT PROJECT</span>
+</div>
+</div>
+
+<header class="header">
+<div class="wrap header__inner">
+<a class="brand" href="index.html"><span aria-hidden="true" class="brand__mark">F</span><span>Fateh’s Auto<span class="brand__dot">.</span></span></a>
+<button aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" class="burger" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Main navigation" class="nav" id="main-nav">
+<ul class="nav__list">
+<li><a href="index.html">Home</a>
+</li>
+<li><a href="catalog.html">Catalog</a>
+</li>
+<li><a href="about.html">About</a>
+</li>
+<li><a href="contacts.html">Contact</a>
+</li>
+
+<li><a aria-current="page" href="login.html" data-account-link>Sign in</a>
+</li>
+<li><a href="cart.html" data-cart-link>Cart <span data-cart-count hidden></span></a></li>
+<li data-admin-link hidden><a href="admin.html">Admin</a></li>
+</ul>
+<a class="button button_dark button_small" href="contacts.html#feedback">Get in touch <span aria-hidden="true">↗</span></a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+
+<section aria-label="Welcome" class="welcome wrap">
+<h2 class="welcome__title">Welcome to our showroom
+
+</h2>
+<p class="welcome__text">We are very happy to deal with you.
+
+</p>
+<span aria-hidden="true" class="welcome__line"></span>
+
+</section>
+
+<section class="page-head wrap">
+<p class="eyebrow">04 / ACCOUNT
+</p>
+<div class="page-head__row">
+<h1>WELCOME<br/><em>BACK.</em>
+</h1>
+<p>Already have an account with us? Sign in with your email or phone number.
+</p>
+</div>
+</section>
+
+<section class="contact wrap section" id="login">
+<div class="contact__form">
+
+<form action="/api/login" class="form" data-api-form="/api/login" method="post">
+<p class="form__hint">Fields marked with an asterisk are required.
+</p>
+
+<div class="field"><label for="login-id">Email or phone number *</label><input autocomplete="username" id="login-id" name="login" maxlength="254" placeholder="name@example.com or +7 900 123 45 67" required="" type="text"/>
+
+</div>
+
+<div class="field"><label for="login-password">Password *</label><input autocomplete="current-password" id="login-password" name="password" required="" type="password"/>
+</div>
+
+<button class="button button_dark" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+
+<p aria-live="polite" class="form__status" role="status">
+</p>
+</form>
+
+<div class="no-account">
+<p>I don’t have an account
+
+</p>
+
+<a class="button button_dark button_small" href="register.html">Create account <span aria-hidden="true">↗</span></a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="wrap">
+<div class="footer__main">
+<div><a class="brand brand_light" href="index.html"><span aria-hidden="true" class="brand__mark">F</span><span>Fateh’s Auto<span class="brand__dot">.</span></span></a>
+<p class="footer__lead">A car for your rhythm.<br/>Your journey starts here.
+</p>
+</div>
+<div>
+<p class="footer__label">EXPLORE
+</p>
+<nav aria-label="Footer navigation">
+<ul class="footer__links">
+<li><a href="catalog.html">Catalog</a>
+</li>
+<li><a href="about.html">About</a>
+</li>
+<li><a href="contacts.html">Contact</a>
+</li>
+<li><a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a></li>
+</ul>
+</nav>
+</div>
+<div>
+<p class="footer__label">EXAMPLE ADDRESS
+</p><address>1 Manezhnaya Square, Moscow<br/>Daily, 10:00 am–8:00 pm</address><a class="footer__contact" href="contacts.html#feedback">Write to us ↗</a>
+</div>
+</div>
+<div class="footer__bottom"><span>© Fateh’s Auto · Student project</span><span>Models, prices and contact details are fictional.</span>
+</div>
+</div>
+</footer>
+</body>
+</html>

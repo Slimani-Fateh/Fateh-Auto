@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    
+    <meta content="Fateh’s Auto — student car dealership project" name="description" />
+    
+    <title>Administration - Fateh’s Auto</title>
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    
+    <link href="assets/style.css" rel="stylesheet" />
+    
+    
+    <link rel="stylesheet" href="assets/lab3.css">
+    <script defer src="assets/lab3.js"></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="topline">
+        <div class="wrap topline__inner">
+            <span>AUTOMOTIVE HOUSE</span>
+            <span>CONCEPT · STUDENT PROJECT</span>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="wrap header__inner">
+            
+            <a class="brand" href="index.html"><span aria-hidden="true" class="brand__mark">F</span><span>Fateh’s Auto<span class="brand__dot">.</span></span></a>
+            
+            <button aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" class="burger" type="button"><span></span><span></span><span></span></button>
+            <nav aria-label="Main navigation" class="nav" id="main-nav">
+                <ul class="nav__list">
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="catalog.html">Catalog</a>
+                    </li>
+                    <li>
+                        
+                        <a href="about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="contacts.html">Contact</a>
+                    </li>
+                    
+                    <li>
+                        <a href="login.html" data-account-link>Sign in</a>
+                    </li>
+<li><a href="cart.html" data-cart-link>Cart <span data-cart-count hidden></span></a></li>
+<li data-admin-link hidden><a href="admin.html">Admin</a></li>
+                </ul>
+                
+                <a class="button button_dark button_small" href="contacts.html#feedback">Get in touch <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="wrap lab-page">
+<h1>Administration</h1>
+<p data-admin-status role="status">Checking access…</p>
+<div data-admin-page hidden>
+  <section class="lab-panel lab-admin-block">
+    <h2>Vehicles</h2>
+    <details data-product-editor>
+      <summary data-editor-title>Add a vehicle</summary>
+      <form class="form" data-admin-product>
+        <input type="hidden" name="id">
+        <div class="lab-columns">
+          <div class="field"><label for="admin-name">Model name</label><input id="admin-name" name="name" minlength="2" maxlength="120" required></div>
+          <div class="field"><label for="admin-alias">Model code</label><input id="admin-alias" name="alias" minlength="2" maxlength="120" pattern="[a-z0-9]+(?:\-[a-z0-9]+)*" placeholder="example-model" required></div>
+          <div class="field"><label for="admin-category">Category</label><select id="admin-category" name="category_id" required></select></div>
+          <div class="field"><label for="admin-price">Price (RUB)</label><input id="admin-price" name="price" type="number" min="0" max="99999999999.99" step="0.01" required></div>
+          <div class="field"><label for="admin-image">Image</label><select id="admin-image" name="image" required></select></div>
+          <label class="check"><input type="checkbox" name="available" checked> Available</label>
+        </div>
+        <div class="field"><label for="admin-short">Short description</label><input id="admin-short" name="short_description" minlength="3" maxlength="255" required></div>
+        <div class="field"><label for="admin-description">Full description</label><textarea id="admin-description" name="description" minlength="3" maxlength="3000" rows="3" required></textarea></div>
+        <div class="lab-actions"><button class="button button_dark button_small" type="submit">Save vehicle</button><button type="button" data-new-product class="plain-button">Clear form</button></div>
+        <p class="form__status" role="status"></p>
+      </form>
+    </details>
+    <form class="lab-sort" data-admin-sort>
+      <div class="field"><label for="sort-column">Sort vehicles by</label><select id="sort-column" name="sort"><option value="id">ID</option><option value="name">Name</option><option value="price">Price</option><option value="category">Category</option><option value="available">Availability</option></select></div>
+      <div class="field"><label for="sort-direction">Order</label><select id="sort-direction" name="direction"><option value="asc">Ascending</option><option value="desc">Descending</option></select></div>
+    </form>
+    <div class="lab-table" data-admin-products></div>
+  </section>
+  <section class="lab-panel lab-admin-block"><h2>Users</h2><div class="lab-table" data-admin-users></div></section>
+  <section class="lab-panel lab-admin-block"><h2>Feedback moderation</h2><div class="lab-table" data-admin-feedback></div></section>
+</div>
+</main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer__main">
+                
+                <div>
+                    <a class="brand brand_light" href="index.html"><span aria-hidden="true" class="brand__mark">F</span><span>Fateh’s Auto<span class="brand__dot">.</span></span></a>
+                    <p class="footer__lead">
+                        A car for your rhythm.<br />Your journey starts here.
+                    </p>
+                </div>
+                
+                <div>
+                    <p class="footer__label">
+                        EXPLORE
+                    </p>
+                    <nav aria-label="Footer navigation">
+                        <ul class="footer__links">
+                            <li>
+                                <a href="catalog.html">Catalog</a>
+                            </li>
+                            <li>
+                                <a href="about.html">About</a>
+                            </li>
+                            <li>
+                                <a href="contacts.html">Contact</a>
+                            </li>
+                        <li><a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a></li>
+</ul>
+                    </nav>
+                </div>
+                
+                <div>
+                    <p class="footer__label">
+                        EXAMPLE ADDRESS
+                    </p><address>1 Manezhnaya Square, Moscow<br />Daily, 10:00 am–8:00 pm</address><a class="footer__contact" href="contacts.html#feedback">Write to us ↗</a>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <span>© Fateh’s Auto · Student project</span><span>Models, prices and contact details are fictional.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

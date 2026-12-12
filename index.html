@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+
+    <meta content="Fateh’s Auto — student car dealership project" name="description" />
+
+    <title>Home — Fateh’s Auto</title>
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+
+    <link href="assets/style.css" rel="stylesheet" />
+
+    
+    
+    <link rel="stylesheet" href="assets/lab3.css?v=offers">
+    <script defer src="assets/lab3.js?v=offers"></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="topline">
+        
+        <div class="wrap topline__inner">
+            <span>AUTOMOTIVE HOUSE</span><span>CONCEPT · STUDENT PROJECT</span>
+            
+        </div>
+    </div>
+
+    <header class="header">
+        
+        <div class="wrap header__inner">
+
+            <a class="brand" href="index.html"><span aria-hidden="true" class="brand__mark">F</span><span>Fateh’s Auto<span class="brand__dot">.</span></span></a>
+
+            <button aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" class="burger" type="button"><span></span><span></span><span></span></button>
+
+            <nav aria-label="Main navigation" class="nav" id="main-nav">
+                
+                <ul class="nav__list">
+                    <li>
+                        <a aria-current="page" href="index.html">Home</a>
+                        
+                    </li>
+                    <li>
+                        <a href="catalog.html">Catalog</a>
+                    </li>
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="contacts.html">Contact</a>
+                    </li>
+                    
+                    <li>
+                        <a href="login.html" data-account-link>Sign in</a>
+                    </li>
+<li><a href="cart.html" data-cart-link>Cart <span data-cart-count hidden></span></a></li>
+<li data-admin-link hidden><a href="admin.html">Admin</a></li>
+                </ul>
+
+                <a class="button button_dark button_small" href="contacts.html#feedback">Get in touch <span aria-hidden="true">↗</span></a>
+                
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section aria-labelledby="hero-title" class="hero" data-slider>
+
+            <img alt="A silver car on a coastal road" class="hero__image" src="assets/hero.webp" />
+
+            <div class="wrap hero__content">
+                <p class="hero__eyebrow">
+                    <span></span> Fateh’s Auto / THE COLLECTION
+                    
+                </p>
+                <h1 id="hero-title">
+                    THE ROAD<br />STARTS<br /><em>WITH YOU.</em>
+                    
+                </h1>
+                <p class="hero__description">
+                    Find the car that fits your life — from everyday journeys to the adventures ahead.
+                    
+                </p>
+                <div class="hero__actions">
+                    <a class="button button_accent" href="catalog.html">Explore the catalog <span aria-hidden="true">↗</span></a><a class="hero__link" href="#offers">Offers &amp; services <span aria-hidden="true">↓</span></a>
+                    
+                </div>
+                <div class="hero__caption">
+                    <span data-slide-number>Fateh’s Auto / 01</span><span>THE FREEDOM TO CHOOSE</span>
+                    
+                </div>
+            </div>
+        <div class="wrap slider-controls" aria-label="Featured vehicles">
+    <button type="button" data-slide-step="-1" aria-label="Previous slide">←</button>
+    <span data-slide-status aria-live="polite">1 / 3</span>
+    <button type="button" data-slide-step="1" aria-label="Next slide">→</button>
+</div>
+</section>
+
+        <div class="intro-strip">
+            <div class="wrap intro-strip__inner">
+                <p>
+                    FOR THE CITY <span>✳</span> FOR THE JOURNEY <span>✳</span> FOR YOUR LIFE
+                    
+                </p><a href="catalog.html">FIND YOUR CAR ↗</a>
+            </div>
+        </div>
+
+        <section class="wrap promo-section" id="offers" aria-labelledby="offers-title">
+            <div class="promo-section__heading">
+                <h2 class="section-title" id="offers-title">OFFERS &amp;<br />SERVICES.</h2>
+                <p>Trade in your current car, rent for your next trip, or give your car specialist care.</p>
+            </div>
+            <div class="promo-board" data-promo-carousel role="group" aria-roledescription="carousel" aria-labelledby="offers-title">
+                <div class="promo-board__stage">
+                    <article class="promo-slide" id="promo-preferred" data-promo-slide aria-labelledby="promo-preferred-title">
+                        <div class="promo-slide__copy">
+                            <p class="promo-slide__label">Preferred client offer</p>
+                            <h3 id="promo-preferred-title">10% off<br />car detailing.</h3>
+                            <p>Preferred clients can ask about a discount on professional interior and exterior detailing.</p>
+                            <a class="button button_accent button_small" href="contacts.html?service=preferred-offer#feedback">Ask about the offer <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="promo-slide__visual">
+                            <img src="assets/showroom.webp" alt="Cars in the Fateh’s Auto showroom" width="1536" height="1024" loading="lazy" decoding="async" />
+                        </div>
+                    </article>
+
+                    <article class="promo-slide" id="promo-trade" data-promo-slide aria-labelledby="promo-trade-title" hidden>
+                        <div class="promo-slide__copy">
+                            <p class="promo-slide__label">Trade-in</p>
+                            <h3 id="promo-trade-title">Trade in<br />your current car.</h3>
+                            <p>Share your car’s make, model, year and mileage to request a valuation.</p>
+                            <a class="button button_accent button_small" href="contacts.html?service=trade-in#feedback">Request a valuation <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="promo-slide__visual">
+                            <img src="assets/sedan-3.webp" alt="Silver sedan seen from the front" width="1536" height="1024" loading="lazy" decoding="async" />
+                        </div>
+                    </article>
+
+                    <article class="promo-slide" id="promo-rental" data-promo-slide aria-labelledby="promo-rental-title" hidden>
+                        <div class="promo-slide__copy">
+                            <p class="promo-slide__label">Car rental</p>
+                            <h3 id="promo-rental-title">A car for<br />your next trip.</h3>
+                            <p>Tell us your dates and preferred vehicle type to check short-term rental availability.</p>
+                            <a class="button button_accent button_small" href="contacts.html?service=rental#feedback">Check rental availability <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="promo-slide__visual">
+                            <img src="assets/suv-2.webp" alt="Charcoal SUV seen from the front" width="1536" height="1024" loading="lazy" decoding="async" />
+                        </div>
+                    </article>
+
+                    <article class="promo-slide" id="promo-care" data-promo-slide aria-labelledby="promo-care-title" hidden>
+                        <div class="promo-slide__copy">
+                            <p class="promo-slide__label">Car care</p>
+                            <h3 id="promo-care-title">Expert care<br />for your car.</h3>
+                            <p>Ask our specialist team about detailing, condition checks and routine maintenance.</p>
+                            <a class="button button_accent button_small" href="contacts.html?service=car-care#feedback">Request a service visit <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="promo-slide__visual">
+                            <img src="assets/electric-2.webp" alt="A polished white electric car" width="1536" height="1024" loading="lazy" decoding="async" />
+                        </div>
+                    </article>
+                </div>
+
+                <div class="promo-board__controls" data-promo-controls hidden>
+                    <div class="promo-board__topics" role="group" aria-label="Choose an offer or service">
+                        <button type="button" data-promo-topic aria-controls="promo-preferred" aria-current="true">Client offer</button>
+                        <button type="button" data-promo-topic aria-controls="promo-trade">Trade-in</button>
+                        <button type="button" data-promo-topic aria-controls="promo-rental">Car rental</button>
+                        <button type="button" data-promo-topic aria-controls="promo-care">Car care</button>
+                    </div>
+                    <button class="promo-board__toggle" type="button" data-promo-toggle>Pause rotation</button>
+                </div>
+                <p class="promo-board__announcement" data-promo-announcement role="status"></p>
+                <noscript>
+                    <p class="promo-board__fallback"><a href="contacts.html?service=trade-in#feedback">Trade-in</a> ·
+                        <a href="contacts.html?service=rental#feedback">Car rental</a> ·
+                        <a href="contacts.html?service=car-care#feedback">Car care</a></p>
+                </noscript>
+            </div>
+        </section>
+
+        <section class="section wrap">
+            <div class="section-head">
+                
+                <div>
+                    <p class="eyebrow">
+                        01 / THE COLLECTION
+                        
+                    </p>
+                    <h2 class="section-title">
+                        YOUR NEXT<br />CAR, REIMAGINED.
+                        
+                    </h2>
+                </div>
+                <div class="section-head__aside">
+                    <p>
+                        Three distinct styles. Endless possibilities.
+                    </p><a class="line-link" href="catalog.html">View all <span aria-hidden="true">↗</span></a>
+                    
+                </div>
+            </div>
+
+            <div class="card-grid" data-featured>
+
+                <article class="car-card" data-category="Sedan" data-model="city one">
+                    
+                    <div class="car-card__image-wrap">
+                        <img alt="Illustration of the City One model" class="car-card__image" loading="eager" src="assets/sedan.webp" /><span class="car-card__tag">Sedan</span>
+                        
+                    </div>
+                    <div class="car-card__body">
+                        <div class="car-card__top">
+                            <h3 class="car-card__title">
+                                City One
+                                
+                            </h3><span class="car-card__price">from ₽2 150 000</span>
+                            
+                        </div>
+                        <div class="car-card__specs">
+                            <span>1.6 L</span><span>Automatic</span>
+                            
+                        </div><a class="car-card__link" href="product.html?model=city-one">View model <span aria-hidden="true">↗</span></a>
+                        
+                    </div>
+                </article>
+
+                <article class="car-card" data-category="SUV" data-model="cross plus">
+                    <div class="car-card__image-wrap">
+                        <img alt="Illustration of the Cross Plus model" class="car-card__image" loading="eager" src="assets/suv.webp" /><span class="car-card__tag">SUV</span>
+                    </div>
+                    <div class="car-card__body">
+                        <div class="car-card__top">
+                            <h3 class="car-card__title">
+                                Cross Plus
+                            </h3><span class="car-card__price">from ₽3 200 000</span>
+                        </div>
+                        <div class="car-card__specs">
+                            <span>2.0 L</span><span>All-wheel drive</span>
+                            
+                        </div><a class="car-card__link" href="product.html?model=cross-plus">View model <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="car-card" data-category="Electric" data-model="volt pro">
+                    <div class="car-card__image-wrap">
+                        <img alt="Illustration of the Volt Pro model" class="car-card__image" loading="eager" src="assets/electric.webp" /><span class="car-card__tag">Electric</span>
+                    </div>
+                    <div class="car-card__body">
+                        <div class="car-card__top">
+                            <h3 class="car-card__title">
+                                Volt Pro
+                            </h3><span class="car-card__price">from ₽4 500 000</span>
+                        </div>
+                        <div class="car-card__specs">
+                            <span>up to 550 km</span><span>Electric</span>
+                            
+                        </div><a class="car-card__link" href="product.html?model=volt-pro">View model <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </div>
+
+            <p class="disclaimer">
+                Images are AI-generated. Names, specifications and prices are fictional and provided for this student project.
+                
+            </p>
+        </section>
+
+        <section class="story">
+            <div class="story__image">
+                <img alt="Interior of a modern car showroom" src="assets/showroom.webp" />
+                
+            </div>
+            <div class="story__copy">
+                <p class="eyebrow">
+                    02 / OUR PHILOSOPHY
+                </p>
+                <h2>
+                    A CHOICE<br />THAT FEELS<br /><em>RIGHT<br />FOR YOU.</em>
+                </h2>
+                <p>
+                    A great journey begins with confidence. We believe finding your car should be simple, with clear information and thoughtful attention to detail.
+                </p><a class="line-link" href="about.html">More about us <span aria-hidden="true">↗</span></a>
+                
+            </div>
+        </section>
+
+        <section class="section wrap">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">
+                        03 / A SIMPLE JOURNEY
+                    </p>
+                    <h2 class="section-title">
+                        FROM FIRST LOOK<br />TO NEW ROADS.
+                    </h2>
+                </div>
+                <div class="section-head__aside">
+                    <p>
+                        It all starts with a few simple steps.
+                    </p>
+                </div>
+            </div>
+            <ol class="steps">
+                
+                <li>
+                    <span class="steps__number">01</span>
+                    <h3>
+                        Explore the catalog
+                    </h3>
+                    <p>
+                        Compare categories and discover a car that suits you.
+                    </p>
+                </li>
+                <li>
+                    <span class="steps__number">02</span>
+                    <h3>
+                        Tell us what matters
+                    </h3>
+                    <p>
+                        Send us a question and share what you are looking for.
+                    </p>
+                </li>
+                <li>
+                    <span class="steps__number">03</span>
+                    <h3>
+                        Discuss the details
+                    </h3>
+                    <p>
+                        At a real dealership, an advisor would help you choose.
+                    </p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="wrap section section_cta">
+            <div class="cta">
+                <div>
+                    <p class="eyebrow">
+                        YOUR JOURNEY STARTS HERE
+                    </p>
+                    <h2>
+                        LET’S GO<br />FURTHER <em>TOGETHER.</em>
+                    </h2>
+                    <p>
+                        Have a question? We would love to hear from you.
+                    </p>
+                </div><a class="button button_dark" href="contacts.html#feedback">Get in touch <span aria-hidden="true">↗</span></a>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer__main">
+                <div>
+                    <a class="brand brand_light" href="index.html"><span aria-hidden="true" class="brand__mark">F</span><span>Fateh’s Auto<span class="brand__dot">.</span></span></a>
+                    
+                    <p class="footer__lead">
+                        A car for your rhythm.<br />Your journey starts here.
+                    </p>
+                </div>
+                <div>
+                    <p class="footer__label">
+                        EXPLORE
+                    </p>
+                    <nav aria-label="Footer navigation">
+                        
+                        <ul class="footer__links">
+                            <li>
+                                <a href="catalog.html">Catalog</a>
+                            </li>
+                            <li>
+                                <a href="about.html">About</a>
+                            </li>
+                            <li>
+                                <a href="contacts.html">Contact</a>
+                            </li>
+                        <li><a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a></li>
+</ul>
+                    </nav>
+                </div>
+                <div>
+                    <p class="footer__label">
+                        EXAMPLE ADDRESS
+                    </p><address>1 Manezhnaya Square, Moscow<br />Daily, 10:00 am–8:00 pm</address><a class="footer__contact" href="contacts.html#feedback">Write to us ↗</a>
+                    
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <span>© Fateh’s Auto · Student project</span><span>Models, prices and contact details are fictional.</span>
+                
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

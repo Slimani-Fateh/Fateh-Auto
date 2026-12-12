@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="utf-8" /> 
+    <meta content="width=device-width,initial-scale=1" name="viewport" /> 
+    <meta content="Fateh’s Auto — student car dealership project" name="description" /> 
+    <title>Catalog — Fateh’s Auto</title> 
+    <link href="https://fonts.googleapis.com" rel="preconnect" /> 
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" /> 
+    <link href="assets/style.css" rel="stylesheet" /> 
+     
+    <link rel="stylesheet" href="assets/lab3.css">
+    <script defer src="assets/lab3.js"></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="topline">
+        <div class="wrap topline__inner">
+            <span>AUTOMOTIVE HOUSE</span><span>CONCEPT · STUDENT PROJECT</span>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="wrap header__inner">
+            
+            <a class="brand" href="index.html"><span aria-hidden="true" class="brand__mark">F</span><span>Fateh’s Auto<span class="brand__dot">.</span></span></a>
+            
+            <button aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" class="burger" type="button"><span></span><span></span><span></span></button>
+            <nav aria-label="Main navigation" class="nav" id="main-nav">
+                <ul class="nav__list">
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    
+                    <li>
+                        <a aria-current="page" href="catalog.html">Catalog</a>
+                    </li>
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+                    <li>
+                        <a href="contacts.html">Contact</a>
+                    </li>
+                    
+                    <li>
+                        <a href="login.html" data-account-link>Sign in</a>
+                    </li>
+<li><a href="cart.html" data-cart-link>Cart <span data-cart-count hidden></span></a></li>
+<li data-admin-link hidden><a href="admin.html">Admin</a></li>
+                </ul>
+                
+                <a class="button button_dark button_small" href="contacts.html#feedback">Get in touch <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-head wrap">
+            <p class="eyebrow">
+                01 / THE Fateh’s Auto COLLECTION
+            </p>
+            <div class="page-head__row">
+                <h1>
+                    FIND YOUR<br /><em>NEXT ROAD.</em>
+                </h1>
+                <p>
+                    A car for every way of life. Explore the collection and find what feels right for you.
+                </p>
+            </div>
+        </section>
+
+        <section aria-labelledby="catalog-title" class="wrap catalog">
+
+            <div class="catalog__toolbar">
+                <div>
+                    <h2 id="catalog-title">
+                        All vehicles <span class="catalog__count" data-count=""></span>
+                        
+                    </h2>
+                    <p>
+                        Sedans, SUVs and electric vehicles
+                    </p>
+                </div>
+                <form class="filters" data-search-form role="search">
+                    
+                    <div class="filter">
+                        <label for="model-search">Search models</label><input id="model-search" name="query" maxlength="100" placeholder="For example, City" type="search" />
+                        
+                    </div>
+                    
+                    <div class="filter">
+                        <label for="category-filter">Category</label><select id="category-filter"><option value="">All categories</option><option value="sedans">Sedan</option><option value="crossovers">SUV</option><option value="electric">Electric</option></select>
+                        
+                    </div>
+                    <button class="button button_dark button_small search-button" type="submit">Search</button>
+                </form>
+            </div>
+
+            <nav aria-label="Catalog categories">
+                <ul class="category-nav">
+                    <li>
+                        <a href="#sedans">Sedans <span data-category-count="sedans"></span></a>
+                    </li>
+                    <li>
+                        <a href="#crossovers">SUVs <span data-category-count="crossovers"></span></a>
+                    </li>
+                    <li>
+                        <a href="#electric">Electric vehicles <span data-category-count="electric"></span></a>
+                    </li>
+                </ul>
+            </nav>
+
+            <p class="disclaimer">
+                Models, specifications and prices are fictional; images are AI-generated.
+                
+            </p>
+
+            <p class="form__status" data-catalog-status role="status">Loading vehicles…</p>
+            <p class="empty" data-empty="" hidden="">
+                No vehicles match your search. Try another model or category.
+            </p>
+
+            <section class="catalog-group" data-group="" id="sedans">
+                
+                <div class="catalog-group__heading">
+                    <div>
+                        <span>01 / CATEGORY</span>
+                        <h2>
+                            Sedans
+                        </h2>
+                    </div>
+                    <p>
+                        For city life and everyday journeys.
+                    </p>
+                </div>
+                <div class="card-grid">
+
+                    
+
+                    
+
+                    
+                </div>
+            </section>
+
+            <section class="catalog-group" data-group="" id="crossovers">
+                <div class="catalog-group__heading">
+                    <div>
+                        <span>02 / CATEGORY</span>
+                        <h2>
+                            SUVs
+                        </h2>
+                    </div>
+                    <p>
+                        For bigger plans and new destinations.
+                    </p>
+                </div>
+                <div class="card-grid">
+
+                    
+
+                    
+
+                    
+                </div>
+            </section>
+
+            <section class="catalog-group" data-group="" id="electric">
+                <div class="catalog-group__heading">
+                    <div>
+                        <span>03 / CATEGORY</span>
+                        <h2>
+                            Electric vehicles
+                        </h2>
+                    </div>
+                    <p>
+                        A quieter drive and a look to the future.
+                    </p>
+                </div>
+                <div class="card-grid">
+
+                    
+
+                    
+
+                    
+                </div>
+            </section>
+
+            <section class="compare">
+                <div class="compare__heading">
+                    <div>
+                        <p class="eyebrow">
+                            AT A GLANCE
+                        </p>
+                        <h2>
+                            COMPARE CATEGORIES.
+                        </h2>
+                    </div>
+                    <p>
+                        A few essentials to help you get started.
+                    </p>
+                </div>
+                <p class="disclaimer">
+                    Illustrative data. On smaller screens, scroll horizontally to view the full table.
+                    
+                </p>
+                
+                <div aria-label="Vehicle category comparison table" class="table-scroll" role="region" tabindex="0">
+                    <table>
+                        <thead>
+                            
+                            <tr>
+                                <th scope="col">Category</th>
+                                <th scope="col">Best for</th>
+                                <th scope="col">Drive</th>
+                                <th scope="col">Starting at</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+                            <tr>
+                                <th scope="row">Sedans</th>
+                                <td>City driving</td>
+                                <td>Front-wheel drive</td>
+                                <td>2 100 000 ₽</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">SUVs</th>
+                                <td>City and travel</td>
+                                <td>Front / all-wheel drive</td>
+                                <td>2 750 000 ₽</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Electric vehicles</th>
+                                <td>City and highway</td>
+                                <td>Rear-wheel drive</td>
+                                <td>3 400 000 ₽</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer__main">
+                
+                <div>
+                    <a class="brand brand_light" href="index.html"><span aria-hidden="true" class="brand__mark">F</span><span>Fateh’s Auto<span class="brand__dot">.</span></span></a>
+                    <p class="footer__lead">
+                        A car for your rhythm.<br />Your journey starts here.
+                    </p>
+                </div>
+                
+                <div>
+                    <p class="footer__label">
+                        EXPLORE
+                    </p>
+                    <nav aria-label="Footer navigation">
+                        <ul class="footer__links">
+                            <li>
+                                <a href="catalog.html">Catalog</a>
+                            </li>
+                            <li>
+                                <a href="about.html">About</a>
+                            </li>
+                            <li>
+                                <a href="contacts.html">Contact</a>
+                            </li>
+                        <li><a href="privacy.html" target="_blank" rel="noopener">Privacy policy</a></li>
+</ul>
+                    </nav>
+                </div>
+                
+                <div>
+                    <p class="footer__label">
+                        EXAMPLE ADDRESS
+                    </p><address>1 Manezhnaya Square, Moscow<br />Daily, 10:00 am–8:00 pm</address><a class="footer__contact" href="contacts.html#feedback">Write to us ↗</a>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <span>© Fateh’s Auto · Student project</span><span>Models, prices and contact details are fictional.</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
