@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+results/
+node_modules/
+*.zip
